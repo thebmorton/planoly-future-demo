@@ -37,6 +37,18 @@
     --chart-4: 43 74% 66%;
     --chart-5: 27 87% 67%;
     --radius: 0.5rem;
+
+    /* Warm Neutral Palette - Future Demo Mode */
+    --warm-bg: #FDFCFB;
+    --warm-card: #F7F6F4;
+    --warm-border: #E8E6E3;
+    --terracotta: #D97757;
+    --warm-brown: #8B7355;
+    --warm-sage: #9CAF88;
+    --warm-gold: #C9A86A;
+    --text-primary: #2D2A27;
+    --text-secondary: #6B6560;
+    --text-tertiary: #9B9490;
   }
   .dark {
     --background: 0 0% 3.9%;

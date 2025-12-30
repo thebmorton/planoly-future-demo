@@ -49,6 +49,20 @@ const config: Config = {
   				'3': 'hsl(var(--chart-3))',
   				'4': 'hsl(var(--chart-4))',
   				'5': 'hsl(var(--chart-5))'
+  			},
+  			warm: {
+  				bg: 'var(--warm-bg)',
+  				card: 'var(--warm-card)',
+  				border: 'var(--warm-border)',
+  				terracotta: 'var(--terracotta)',
+  				brown: 'var(--warm-brown)',
+  				sage: 'var(--warm-sage)',
+  				gold: 'var(--warm-gold)',
+  				text: {
+  					primary: 'var(--text-primary)',
+  					secondary: 'var(--text-secondary)',
+  					tertiary: 'var(--text-tertiary)',
+  				}
   			}
   		},
   		borderRadius: {
