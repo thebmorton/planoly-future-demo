@@ -16,11 +16,11 @@ function SidebarItem({ icon, text, isActive, onClick, comingSoon }: SidebarItemP
   const [showTooltip, setShowTooltip] = useState(false)
 
   const baseClasses =
-    "flex items-center h-12 cursor-pointer font-medium text-[15px] relative px-2 py-1 mx-0.5 rounded-lg whitespace-nowrap overflow-hidden transition-all duration-200"
+    "flex items-center h-12 cursor-pointer font-medium text-[15px] relative px-2 py-1 mx-0.5 whitespace-nowrap overflow-hidden transition-all duration-200"
 
   const activeClasses = isActive
-    ? "bg-[#F0EBE3] text-[#8B7355] border-l-4 border-[#D97757]"
-    : "text-[#6B6560] hover:bg-[#F7F6F4]"
+    ? "bg-[#F0EBE3] text-[#8B7355] border-l-4 border-[#D97757] rounded-r-lg"
+    : "text-[#6B6560] hover:bg-[#F7F6F4] rounded-lg"
 
   const handleClick = () => {
     if (comingSoon) {
