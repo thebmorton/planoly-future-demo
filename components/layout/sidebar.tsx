@@ -136,8 +136,8 @@ export function Sidebar() {
       </div>
 
       {/* Footer Section */}
-      <div>
-        <div className="p-2 space-y-1">
+      <div className="pb-3 pt-2 border-t border-[#E8E6E3]">
+        <div className="px-2 space-y-2">
           {NAVIGATION.footer.map((item, index) => {
             const IconComponent = item.icon
             const isActive = item.path ? pathname === item.path : false

@@ -17,7 +17,7 @@ const geistMono = localFont({
 
 export const metadata: Metadata = {
   title: "Planoly Future Demo",
-  description: "Solo seller mode prototype for Planoly",
+  description: "Future demo prototype for Planoly",
 };
 
 export default function RootLayout({
