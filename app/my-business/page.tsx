@@ -41,14 +41,14 @@ export default function MyBusinessPage() {
     </span>
   )
 
-  // Figma design system 400 shades for pill badges
+  // Figma design system 200 shades for pill badges (lighter, calming tones)
   const colors = [
-    '#a36b6e', // Berry/400 - dusty rose
-    '#b4c3df', // Cornflower/400 - soft blue
-    '#e1d38a', // Starfruit/400 - soft yellow
-    '#e08a79', // Tomato/400 - coral (substituting for Magic)
-    '#65d09e', // Leaf/400 - mint green
-    '#f3bd5a', // Gold/400 - warm gold
+    '#d1b5b6', // Berry/200 - light dusty rose
+    '#dde1ec', // Cornflower/200 - light soft blue
+    '#eae4b7', // Starfruit/200 - light soft yellow
+    '#ebc7be', // Tomato/200 - light coral (substituting for Magic)
+    '#c3edd9', // Leaf/200 - light mint green
+    '#fae5bf', // Gold/200 - light warm gold
   ]
 
   return (
