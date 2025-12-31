@@ -80,6 +80,12 @@ const config: Config = {
   			lg: 'var(--radius)',
   			md: 'calc(var(--radius) - 2px)',
   			sm: 'calc(var(--radius) - 4px)'
+  		},
+  		fontFamily: {
+  			// Decorative serif for large headings (similar to Adobe Caslon Pro)
+  			serif: ['Libre Caslon Text', 'Crimson Text', 'Georgia', 'serif'],
+  			// Primary UI font (similar to Aktiv Grotesk)
+  			sans: ['DM Sans', 'Inter', '-apple-system', 'BlinkMacSystemFont', 'Segoe UI', 'system-ui', 'sans-serif'],
   		}
   	}
   },
