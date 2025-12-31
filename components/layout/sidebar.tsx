@@ -19,8 +19,8 @@ function SidebarItem({ icon, text, isActive, onClick, comingSoon }: SidebarItemP
     "flex items-center h-12 cursor-pointer font-medium text-[15px] relative px-2 py-1 mx-0.5 whitespace-nowrap overflow-hidden transition-all duration-200"
 
   const activeClasses = isActive
-    ? "bg-[#F0EBE3] text-[#8B7355] border-l-4 border-[#D97757] rounded-r-lg"
-    : "text-[#6B6560] hover:bg-[#F7F6F4] rounded-lg"
+    ? "bg-warm-card-alt text-warm-brown border-l-4 border-warm-accent rounded-r-lg"
+    : "text-warm-text-secondary hover:bg-warm-card rounded-lg"
 
   const handleClick = () => {
     if (comingSoon) {
@@ -69,7 +69,7 @@ export function Sidebar() {
   }
 
   return (
-    <nav className="group flex flex-col justify-between min-h-full w-[68px] hover:w-60 overflow-x-hidden border-r border-[#E8E6E3] p-2 text-sm font-sans transition-all duration-300 ease-in-out hover:delay-300 z-10 flex-shrink-0 bg-[#FDFCFB]">
+    <nav className="group flex flex-col justify-between min-h-full w-[68px] hover:w-60 overflow-x-hidden border-r border-warm-border p-2 text-sm font-sans transition-all duration-300 ease-in-out hover:delay-300 z-10 flex-shrink-0 bg-warm-bg">
       <div>
         {/* Logo Section */}
         <div className="flex cursor-pointer my-3 mb-8 whitespace-nowrap items-center">
@@ -136,7 +136,7 @@ export function Sidebar() {
       </div>
 
       {/* Footer Section */}
-      <div className="pb-3 pt-2 border-t border-[#E8E6E3]">
+      <div className="pb-3 pt-2 border-t border-warm-border">
         <div className="px-2 space-y-2">
           {NAVIGATION.footer.map((item, index) => {
             const IconComponent = item.icon

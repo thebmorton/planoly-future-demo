@@ -38,7 +38,7 @@ export function InstagramConnect({ isOpen, onClose, onConnect, onSkip }: Instagr
     <Dialog open={isOpen} onOpenChange={onClose}>
       <DialogContent className="max-w-md bg-white">
         <DialogHeader>
-          <DialogTitle className="text-2xl font-bold text-[#2D2A27]">
+          <DialogTitle className="text-2xl font-bold text-warm-text-primary">
             Connect your Instagram
           </DialogTitle>
         </DialogHeader>
@@ -48,10 +48,10 @@ export function InstagramConnect({ isOpen, onClose, onConnect, onSkip }: Instagr
             <div className="inline-flex items-center justify-center w-20 h-20 rounded-full bg-gradient-to-br from-purple-500 via-pink-500 to-orange-500 mb-4">
               <Instagram className="w-10 h-10 text-white" />
             </div>
-            <h3 className="text-lg font-semibold text-[#2D2A27] mb-2">
+            <h3 className="text-lg font-semibold text-warm-text-primary mb-2">
               Get AI-powered insights
             </h3>
-            <p className="text-[#6B6560]">
+            <p className="text-warm-text-secondary">
               Connect your Instagram account to receive personalized content strategy recommendations based on your actual performance.
             </p>
           </div>
@@ -73,7 +73,7 @@ export function InstagramConnect({ isOpen, onClose, onConnect, onSkip }: Instagr
             </Button>
           </div>
 
-          <p className="text-xs text-[#9B9490] text-center">
+          <p className="text-xs text-warm-text-tertiary text-center">
             We'll never post without your permission
           </p>
         </div>

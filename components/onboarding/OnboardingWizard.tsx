@@ -114,7 +114,7 @@ export function OnboardingWizard({ isOpen, onClose, onComplete }: OnboardingWiza
     <Dialog open={isOpen} onOpenChange={onClose}>
       <DialogContent className="max-w-2xl bg-white">
         <DialogHeader>
-          <DialogTitle className="text-2xl font-bold text-[#2D2A27]">
+          <DialogTitle className="text-2xl font-bold text-warm-text-primary">
             Let's set up your profile
           </DialogTitle>
         </DialogHeader>
@@ -122,7 +122,7 @@ export function OnboardingWizard({ isOpen, onClose, onComplete }: OnboardingWiza
         <div className="space-y-6">
           {/* Progress Bar */}
           <div>
-            <div className="flex justify-between text-sm text-[#6B6560] mb-2">
+            <div className="flex justify-between text-sm text-warm-text-secondary mb-2">
               <span>Step {step} of {totalSteps}</span>
               <span>{Math.round(progress)}%</span>
             </div>
@@ -133,7 +133,7 @@ export function OnboardingWizard({ isOpen, onClose, onComplete }: OnboardingWiza
           <div className="min-h-[300px]">
             {step === 1 && (
               <div className="space-y-4">
-                <h3 className="text-xl font-semibold text-[#2D2A27]">Tell us about your business</h3>
+                <h3 className="text-xl font-semibold text-warm-text-primary">Tell us about your business</h3>
                 <div className="space-y-2">
                   <Label htmlFor="businessName">Business Name</Label>
                   <Input
@@ -152,14 +152,14 @@ export function OnboardingWizard({ isOpen, onClose, onComplete }: OnboardingWiza
                     onChange={(e) => setLocalData({ ...localData, mainOffering: e.target.value })}
                     rows={4}
                   />
-                  <p className="text-xs text-[#9B9490]">{localData.mainOffering.length} / 20</p>
+                  <p className="text-xs text-warm-text-tertiary">{localData.mainOffering.length} / 20</p>
                 </div>
               </div>
             )}
 
             {step === 2 && (
               <div className="space-y-4">
-                <h3 className="text-xl font-semibold text-[#2D2A27]">Who's your ideal customer?</h3>
+                <h3 className="text-xl font-semibold text-warm-text-primary">Who's your ideal customer?</h3>
                 <div className="space-y-2">
                   <Label htmlFor="targetCustomer">Describe your target customer (20 chars min)</Label>
                   <Textarea
@@ -169,15 +169,15 @@ export function OnboardingWizard({ isOpen, onClose, onComplete }: OnboardingWiza
                     onChange={(e) => setLocalData({ ...localData, targetCustomer: e.target.value })}
                     rows={4}
                   />
-                  <p className="text-xs text-[#9B9490]">{localData.targetCustomer.length} / 20</p>
+                  <p className="text-xs text-warm-text-tertiary">{localData.targetCustomer.length} / 20</p>
                 </div>
               </div>
             )}
 
             {step === 3 && (
               <div className="space-y-4">
-                <h3 className="text-xl font-semibold text-[#2D2A27]">What are your goals?</h3>
-                <p className="text-[#6B6560]">Select all that apply</p>
+                <h3 className="text-xl font-semibold text-warm-text-primary">What are your goals?</h3>
+                <p className="text-warm-text-secondary">Select all that apply</p>
                 <div className="space-y-3">
                   {GOALS_OPTIONS.map((goal) => (
                     <div key={goal} className="flex items-center space-x-2">
@@ -197,8 +197,8 @@ export function OnboardingWizard({ isOpen, onClose, onComplete }: OnboardingWiza
 
             {step === 4 && (
               <div className="space-y-4">
-                <h3 className="text-xl font-semibold text-[#2D2A27]">What challenges do you face?</h3>
-                <p className="text-[#6B6560]">Select all that apply</p>
+                <h3 className="text-xl font-semibold text-warm-text-primary">What challenges do you face?</h3>
+                <p className="text-warm-text-secondary">Select all that apply</p>
                 <div className="space-y-3">
                   {CHALLENGES_OPTIONS.map((challenge) => (
                     <div key={challenge} className="flex items-center space-x-2">
@@ -218,8 +218,8 @@ export function OnboardingWizard({ isOpen, onClose, onComplete }: OnboardingWiza
 
             {step === 5 && (
               <div className="space-y-4">
-                <h3 className="text-xl font-semibold text-[#2D2A27]">What content do you create?</h3>
-                <p className="text-[#6B6560]">Select all that apply</p>
+                <h3 className="text-xl font-semibold text-warm-text-primary">What content do you create?</h3>
+                <p className="text-warm-text-secondary">Select all that apply</p>
                 <div className="space-y-3">
                   {CONTENT_TYPES_OPTIONS.map((type) => (
                     <div key={type} className="flex items-center space-x-2">
@@ -239,8 +239,8 @@ export function OnboardingWizard({ isOpen, onClose, onComplete }: OnboardingWiza
 
             {step === 6 && (
               <div className="space-y-4">
-                <h3 className="text-xl font-semibold text-[#2D2A27]">What do you sell?</h3>
-                <p className="text-[#6B6560]">Select all that apply</p>
+                <h3 className="text-xl font-semibold text-warm-text-primary">What do you sell?</h3>
+                <p className="text-warm-text-secondary">Select all that apply</p>
                 <div className="space-y-3">
                   {SELLING_TYPES_OPTIONS.map((type) => (
                     <div key={type} className="flex items-center space-x-2">
@@ -260,7 +260,7 @@ export function OnboardingWizard({ isOpen, onClose, onComplete }: OnboardingWiza
           </div>
 
           {/* Navigation Buttons */}
-          <div className="flex justify-between pt-4 border-t border-[#E8E6E3]">
+          <div className="flex justify-between pt-4 border-t border-warm-border">
             <Button
               variant="outline"
               onClick={handleBack}
@@ -271,7 +271,7 @@ export function OnboardingWizard({ isOpen, onClose, onComplete }: OnboardingWiza
             <Button
               onClick={handleNext}
               disabled={!canProceed()}
-              className="bg-[#D97757] hover:bg-[#C86847] text-white"
+              className="bg-warm-accent hover:bg-warm-accent-hover text-white"
             >
               {step === totalSteps ? "Complete" : "Continue"}
             </Button>

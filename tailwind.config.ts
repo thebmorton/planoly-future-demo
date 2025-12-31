@@ -52,12 +52,23 @@ const config: Config = {
   			},
   			warm: {
   				bg: 'var(--warm-bg)',
-  				card: 'var(--warm-card)',
-  				border: 'var(--warm-border)',
-  				terracotta: 'var(--terracotta)',
-  				brown: 'var(--warm-brown)',
-  				sage: 'var(--warm-sage)',
-  				gold: 'var(--warm-gold)',
+  				card: {
+  					DEFAULT: 'var(--warm-card)',
+  					alt: 'var(--warm-card-alt)',
+  				},
+  				border: {
+  					DEFAULT: 'var(--warm-border)',
+  					light: 'var(--warm-border-light)',
+  				},
+  				accent: {
+  					DEFAULT: 'var(--warm-accent)',
+  					hover: 'var(--warm-accent-hover)',
+  				},
+  				brown: {
+  					DEFAULT: 'var(--warm-brown)',
+  					dark: 'var(--warm-brown-dark)',
+  				},
+  				berry: 'var(--warm-berry)',
   				text: {
   					primary: 'var(--text-primary)',
   					secondary: 'var(--text-secondary)',

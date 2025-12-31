@@ -38,17 +38,27 @@
     --chart-5: 27 87% 67%;
     --radius: 0.5rem;
 
-    /* Warm Neutral Palette - Future Demo Mode */
-    --warm-bg: #FDFCFB;
-    --warm-card: #F7F6F4;
-    --warm-border: #E8E6E3;
-    --terracotta: #D97757;
-    --warm-brown: #8B7355;
-    --warm-sage: #9CAF88;
-    --warm-gold: #C9A86A;
-    --text-primary: #2D2A27;
-    --text-secondary: #6B6560;
-    --text-tertiary: #9B9490;
+    /* Planoly Warm Palette - From Figma Design System */
+    /* Backgrounds */
+    --warm-bg: #FBFAF9;          /* Neutral/50 - lightest warm white */
+    --warm-card: #F5F1EE;        /* Almond/100 - warm beige card */
+    --warm-card-alt: #F2ECE6;    /* Almond/200 - deeper beige variation */
+
+    /* Borders */
+    --warm-border: #EAE1D6;      /* Almond/300 - warm taupe border */
+    --warm-border-light: #D9D5D3; /* Neutral/200 - lighter border */
+
+    /* Accents */
+    --warm-accent: #E97460;      /* Tomato/500 - warm coral (primary) */
+    --warm-accent-hover: #D8604C; /* Tomato/600 - deeper coral (hover) */
+    --warm-brown: #B1A28F;       /* Almond/600 - muted warm brown */
+    --warm-brown-dark: #6E655A;  /* Almond/900 - deeper brown */
+    --warm-berry: #A36B6E;       /* Berry/400 - dusty rose accent */
+
+    /* Text */
+    --text-primary: #3A3A3A;     /* Neutral/800 - dark charcoal */
+    --text-secondary: #6F6E6D;   /* Neutral/600 - medium gray */
+    --text-tertiary: #BEBBB9;    /* Neutral/300 - light gray */
   }
   .dark {
     --background: 0 0% 3.9%;
