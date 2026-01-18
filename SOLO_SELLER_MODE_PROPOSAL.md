@@ -286,8 +286,18 @@ interface ConnectedAccount {
 
 ---
 
-#### Stage 5: Distribution/Planning (Calendar)
-**Purpose**: Visual planning with strategic guidance
+#### Stage 5: Distribution/Planning
+**Purpose**: Visual-first planning combining calendar scheduling and Instagram grid aesthetics
+
+**Core Philosophy**:
+Instagram users treat their grid as their homepage/landing page. They need to plan aesthetically (not just chronologically) to maintain visual cohesion and brand identity. This stage provides three complementary views for different planning mindsets.
+
+---
+
+### Three Planning Views
+
+#### 1. 📅 Calendar View
+**Purpose**: Timeline-based scheduling across platforms
 
 **Enhancements to Existing Calendar**:
 - **Color-coded by pillar** (not by label)
@@ -295,6 +305,7 @@ interface ConnectedAccount {
 - **"Suggested next post"** card based on gaps
 - **One-click reschedule** (drag-drop already exists)
 - **Campaign view mode**: Filter to show only campaign posts
+- **Drag from drafts**: Pull unscheduled content directly onto calendar dates
 
 **AI Integration**:
 - Smart scheduling: "Post this [pillar] on Tuesday at 2pm"
@@ -302,9 +313,163 @@ interface ConnectedAccount {
 - Campaign planning wizard: "Plan a launch campaign"
 - Batch scheduling: "Schedule next 7 days of content"
 
+---
+
+#### 2. 📱 Grid View (NEW - Critical Feature)
+**Purpose**: Instagram visual aesthetic planning - see and arrange your grid before it goes live
+
+**Why This Matters**:
+- Users plan visually, not just chronologically
+- Instagram grid is their digital storefront/homepage
+- Aesthetic patterns matter (color flow, content balance, composition)
+- Need to see the "before and after" transformation
+
+**Layout**:
+```
+┌─────────────────────────────────────────────────────────┐
+│  Current Grid (Published)    Future Grid (Scheduled)    │
+│  ┌─────────────────────┐    ┌─────────────────────┐    │
+│  │ [post] [post] [post]│    │ [post] [post] [post]│    │
+│  │ [post] [post] [post]│    │ [post] [post] [post]│    │
+│  │ [post] [post] [post]│    │ [post] [post] [post]│    │
+│  └─────────────────────┘    └─────────────────────┘    │
+│  ⚠️ 2 collab posts missing   Drag to reorder →        │
+└─────────────────────────────────────────────────────────┘
+```
+
+**Key Features**:
+
+1. **Last 9 Published Posts** (Current Grid)
+   - Fetched from Instagram API
+   - 4:5 aspect ratio thumbnails (true Instagram proportions)
+   - **Collaboration post awareness**:
+     - Display "⚠️ X collab posts not shown" indicator
+     - Explain: "Instagram doesn't share collab posts via API"
+     - Option to manually upload missing posts to fill gaps
+   - Read-only (can't reorder published content)
+   - Click to see post analytics
+
+2. **Upcoming Posts Grid** (Future Grid)
+   - Shows next 9+ scheduled posts in grid order
+   - **Fully drag-and-drop reorderable**
+   - Color-coded badges showing content pillar
+   - Hover to see post caption preview
+   - Schedule date stamp on each thumbnail
+   - Visual indicators:
+     - Green check: Fully ready to publish
+     - Yellow clock: Needs caption/hashtags
+     - Blue wand: AI-suggested placement
+
+3. **Side-by-Side Preview**
+   - See transformation: Current → Future
+   - Detect aesthetic patterns:
+     - "Your grid alternates product/lifestyle every 3 posts"
+     - "Color flow: Warm → Cool → Warm detected"
+   - AI suggestions:
+     - "Try moving the pink post here for better balance"
+     - "Your grid is heavy on product posts - add 1-2 lifestyle posts"
+
+4. **Content Pillar Visual Indicators**
+   - Subtle color badges on thumbnails
+   - Example: Product Launch (coral), BTS (mint), Educational (gold)
+   - Toggle to see pillar distribution overlay
+   - Click pillar badge to filter grid by that pillar
+
+5. **Drag-and-Drop Capabilities**:
+   - Reorder within grid (swap positions)
+   - Drag from Content Bank → Grid
+   - Drag from Grid → Calendar (converts to date-specific post)
+   - Drag from Calendar → Grid (removes specific date, adds to queue)
+
+**Edge Cases Handled**:
+- **Fewer than 9 scheduled posts**: Show empty grid slots with "Add post" prompt
+- **More than 9 scheduled posts**: Scroll to see additional rows (12, 15, 18 posts)
+- **Missing collaboration posts**:
+  - Show count of missing posts
+  - Provide manual upload option
+  - Explain in onboarding: "We show what we can access from Instagram's API"
+
+**Mobile Considerations** (for future):
+- Grid view works best on desktop (primary use case)
+- Mobile: Show vertical scrolling list of upcoming posts
+- Tap to reorder (not drag-and-drop on mobile)
+
+---
+
+#### 3. 📋 Queue View
+**Purpose**: Simple linear post queue for users who don't care about grid aesthetics
+
+**Features**:
+- Vertical list of upcoming posts
+- Shows next 20-30 posts in chronological order
+- Quick actions: Edit, Delete, Duplicate, Reschedule
+- Drag to reorder (changes publish date)
+- Best for users who:
+  - Don't focus on Instagram grid aesthetics
+  - Plan for multiple platforms equally
+  - Prefer list-based workflows
+
+---
+
+### Content Bank / Drafts Sidebar
+**Purpose**: Hold unscheduled content that can be dragged onto calendar or grid
+
+**Features**:
+- Sidebar panel (collapsible)
+- Shows all content that has:
+  - No publish date set
+  - Been created but not scheduled
+  - Been removed from calendar/grid
+- Filterable by:
+  - Content pillar
+  - Media type (photo, carousel, video, story)
+  - Creation date
+  - AI-suggested ("Ready to publish")
+- Actions:
+  - Drag to calendar or grid
+  - Quick edit
+  - Delete
+  - Duplicate
+
+**Visual Design**:
+- Small thumbnail previews (2:3 aspect ratio for sidebar space)
+- First line of caption shown
+- Content pillar color badge
+- Status indicator (draft, needs review, ready)
+
+---
+
+### Cross-View Interactions
+
+**Drag-and-Drop Between Views**:
+- Calendar → Grid: Removes date, adds to grid queue
+- Grid → Calendar: Opens date picker, schedules
+- Drafts → Calendar: Opens date picker
+- Drafts → Grid: Adds to grid queue
+- Grid → Drafts: Unschedules, moves to drafts
+
+**Unified State Management**:
+- All views share same content data
+- Changes in one view instantly reflected in others
+- Undo/redo support across all views
+
+---
+
+### AI Integration for Distribution
+
+**Smart Grid Suggestions**:
+- "Your grid looks better with the blue post here" (visual harmony)
+- "Try posting this pillar type on Thursdays - they perform 40% better"
+- "Alternate product/lifestyle posts for engagement balance"
+
+**Pattern Detection**:
+- Analyze successful grid arrangements from past performance
+- Detect user's aesthetic preferences (color patterns, composition flow)
+- Suggest posting rhythm: "You typically post Mon/Wed/Fri - continue?"
+
 **Simplified from Team Mode**:
 - Remove: Multi-account switching, team collaboration, complex filters
-- Keep: Visual grid, drag-drop, quick add, notes
+- Keep: Visual planning, drag-drop, quick add, notes, multiple views
 
 ---
 

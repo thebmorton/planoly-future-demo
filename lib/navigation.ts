@@ -22,27 +22,27 @@ export const NAVIGATION: NavigationConfig = {
     {
       icon: Sparkles,
       text: "Create",
-      comingSoon: true,
+      path: "/create",
     },
     {
       icon: Calendar,
       text: "Calendar",
-      comingSoon: true,
+      path: "/calendar",
     },
     {
       icon: MessageCircle,
       text: "Engage",
-      comingSoon: true,
+      path: "/engage",
     },
     {
       icon: DollarSign,
       text: "Sell",
-      comingSoon: true,
+      path: "/sell",
     },
     {
       icon: BarChart3,
       text: "Analytics",
-      comingSoon: true,
+      path: "/analytics",
     },
   ],
   footer: [

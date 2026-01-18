@@ -3,6 +3,7 @@ import { DM_Sans, Libre_Caslon_Text } from "next/font/google";
 import "./globals.css";
 import { Sidebar } from "@/components/layout/sidebar";
 import { TopBar } from "@/components/layout/top-bar";
+import { Toaster } from "@/components/ui/toaster";
 
 // Primary UI font (similar to Aktiv Grotesk)
 const dmSans = DM_Sans({
@@ -44,6 +45,7 @@ export default function RootLayout({
             </main>
           </div>
         </div>
+        <Toaster />
       </body>
     </html>
   );

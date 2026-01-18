@@ -49,8 +49,8 @@
     --warm-border-light: #D9D5D3; /* Neutral/200 - lighter border */
 
     /* Accents */
-    --warm-accent: #E97460;      /* Tomato/500 - warm coral (primary) */
-    --warm-accent-hover: #D8604C; /* Tomato/600 - deeper coral (hover) */
+    --warm-accent: #813A4A;      /* Berry/500 - deep burgundy (primary) */
+    --warm-accent-hover: #6D3340; /* Berry/600 - deeper burgundy (hover) */
     --warm-brown: #B1A28F;       /* Almond/600 - muted warm brown */
     --warm-brown-dark: #6E655A;  /* Almond/900 - deeper brown */
     --warm-berry: #A36B6E;       /* Berry/400 - dusty rose accent */
